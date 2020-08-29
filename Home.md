@@ -6,4 +6,4 @@ Este projeto tem como objetivo a criação de um software para a mediação de s
 ### **Desenvolvedor**
 Mario Kawano Guizerian<br/>
 Técnico em informática pelo Instituto Federal de Educação Ciência e Tecnologia de São Paulo <br/>
-Atualmente Cursando Ciência da Computação pela Universidade Presbiteriana Mackenzie 
+Atualmente cursando Ciência da Computação pela Universidade Presbiteriana Mackenzie 
