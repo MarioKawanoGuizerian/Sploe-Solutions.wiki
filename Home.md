@@ -1,6 +1,9 @@
 # **SPLOE Solutions**
 
-Este projeto tem como objetivo a criação de um software para a mediação de serviços (reparos, instalações, etc..). O usuário usufruir de serviços prestados por outras pessoas, bem como oferecer seus próprios serviços. O aplicativo oferecerá um sistema de prioridade(urgência do serviço contratado) e disponibilidade (usuários podem "trancar" seus serviços por determinado tempo).
+ Este projeto tem como objetivo a criação de um software para a mediação de serviços (reparos, instalações, etc..). O usuário poderá usufruir de serviços prestados por outras pessoas, bem como oferecer seus próprios, mediante pagamento pela plataforma. <br/>
+ O prestador de serviço poderá criar área descrevendo o trabalho que está disposta a oferecer e a quantia cobrada(esses poderão ser "trancados" pelo usuário caso ele queira parar de fornecer o serviço momentaneamente/permanentemente). O consumidor, ao fazer uma solicitação, poderá informar suas necessidades e a urgência para a resolução da tarefa. <br/>
+ Ao fim, usuários poderão avaliar sua experiência com o determinado serviço
+ 
 
 
 ### **Desenvolvedor**
