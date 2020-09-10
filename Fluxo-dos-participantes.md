@@ -17,7 +17,7 @@
  - Cliente explica os detalhes do serviço que deseja encomendar (pode mandar texto e imagens)
  - Usuário prestador devolve uma mensagem aceitando, ou não, o serviço
  - Em caso de negócio, o cliente negocia com o prestador a quantia a ser paga, por meio de um serviço de pagamento online (PayPal ou outro serviço de carteira virtual) 
- - O sistema de pagamento autoriza a transação *
+ - O sistema de pagamento autoriza a transação 
  - Caso o serviço não tenha sido iniciado, o cliente pode cancelar o pedido, recebendo um reembolso da quantia paga (caso ela tenha sido paga antes do serviço)
  - Após o serviço o cliente pode escolher dar uma quantia extra ao prestador (também precisa ser autorizada pelo sistema de pagamento externo)
  - O usuário poderá avaliar no sistema a experiência com o prestador
