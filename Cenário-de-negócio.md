@@ -1,4 +1,6 @@
-![Fluxo das atividades](https://www.imagemhost.com.br/image/hQaE0)
+
+![](https://www.imagemhost.com.br/images/2020/09/10/fluxo.png)
+
 ###  Atores:
 - Usuário cliente
 - Usuário Prestador
