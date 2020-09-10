@@ -1,3 +1,4 @@
+![Fluxo das atividades](https://ibb.co/4JqR3sG)
 ###  Atores:
 - Usuário cliente
 - Usuário Prestador
