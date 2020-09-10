@@ -13,7 +13,7 @@
  - Cliente informa ao sistema qual serviço ele procura 
  - Sistema devolve ao cliente as opções do serviço desejado 
  - Cliente entra na página do serviço escolhido
- - Cliente abre um "serviço" com o usuário prestador
+ - Cliente abre um serviço com o usuário prestador
  - Cliente explica os detalhes do serviço que deseja encomendar (pode mandar texto e imagens)
  - Usuário prestador devolve uma mensagem aceitando, ou não, o serviço
  - Em caso de negócio, o cliente negocia com o prestador a quantia a ser paga, por meio de um serviço de pagamento online (PayPal ou outro serviço de carteira virtual) 
