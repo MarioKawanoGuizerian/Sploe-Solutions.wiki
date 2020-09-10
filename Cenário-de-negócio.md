@@ -1,4 +1,4 @@
-![Fluxo das atividades](https://ibb.co/4JqR3sG)
+![Fluxo das atividades](https://www.imagemhost.com.br/image/hQaE0)
 ###  Atores:
 - Usuário cliente
 - Usuário Prestador
