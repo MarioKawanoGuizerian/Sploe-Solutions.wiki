@@ -13,7 +13,7 @@
  - Cliente abre um "serviço" com o usuário prestador
  - Cliente explica os detalhes do serviço que deseja encomendar (pode mandar texto e imagens)
  - Usuário prestador devolve uma mensagem aceitando, ou não, o serviço
- - Em caso de negócio, o cliente negocia com o prestador a quantia a ser paga, por meio de um serviço de pagamento online (PayPal, etc..) 
+ - Em caso de negócio, o cliente negocia com o prestador a quantia a ser paga, por meio de um serviço de pagamento online (PayPal ou outro serviço de carteira virtual) 
  - O sistema de pagamento autoriza a transação *
  - Caso o serviço não tenha sido iniciado, o cliente pode cancelar o pedido, recebendo um reembolso da quantia paga (caso ela tenha sido paga antes do serviço)
  - Após o serviço o cliente pode escolher dar uma quantia extra ao prestador (também precisa ser autorizada pelo sistema de pagamento externo)
@@ -42,8 +42,7 @@
  - Administrador pode receber mensagens com pedidos de admissão para a posição de prestador de serviço
  - Administrador deve tomar as decisões adequadas aos pedidos, conforme sua natureza (aceitar admissão caso o pedido seja valido | tomar ações para serviços denunciados)
 
-
 ### Casos especiais
   - Caso nenhum usuário preste o serviço desejado o sistema não retornará nenhuma página ao cliente
   - Caso o sistema não aceite o pagamento, ambos os usuários do negócio serão informado, via mensagem
-  - Caso algo impessa o serviço de ser concluido, os usuários envolvidos deverão negociar entre si o caminho a ser tomado (o serviço foi iniciado, mas acaba sendo inviável).
+  - Caso algo impeça o serviço de ser concluído, os usuários envolvidos deverão negociar entre si o caminho a ser tomado (o serviço foi iniciado, mas acaba sendo inviável).
