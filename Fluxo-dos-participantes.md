@@ -18,7 +18,7 @@
  - Usuário prestador devolve uma mensagem aceitando, ou não, o serviço
  - Em caso de negócio, o cliente negocia com o prestador a quantia a ser paga, por meio de um serviço de pagamento online (PayPal ou outro serviço de carteira virtual) 
  - O sistema de pagamento autoriza a transação 
- - Caso o serviço não tenha sido iniciado, o cliente pode cancelar o pedido, recebendo um reembolso da quantia paga (caso ela tenha sido paga antes do serviço)
+ - Caso o serviço não tenha sido iniciado, o cliente pode alterar o pedido ou cancelar o pedido, recebendo um reembolso da quantia paga (em caso de cancelamento).
  - Após o serviço o cliente pode escolher dar uma quantia extra ao prestador (também precisa ser autorizada pelo sistema de pagamento externo)
  - O usuário poderá avaliar no sistema a experiência com o prestador
  - Em caso de problemas/complicações, o cliente pode denunciar, ao administrador, o serviço/usuário prestador (envia descrição do problema + provas do ocorrido)
