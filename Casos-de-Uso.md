@@ -1,3 +1,4 @@
+![Caso de Uso]
 ## Dicionário de Dados
 ### Atores
 - **Cliente**:  Usuário que utiliza o sistema para solicitar serviços (pode fornecer feedback dos serviços)
