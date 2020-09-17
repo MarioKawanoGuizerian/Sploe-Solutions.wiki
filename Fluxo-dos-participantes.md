@@ -20,6 +20,7 @@
  - O sistema de pagamento autoriza a transação 
  - Caso o serviço não tenha sido iniciado, o cliente pode alterar ou cancelar o pedido, recebendo um reembolso da quantia paga (em caso de cancelamento).
  - Após o serviço o cliente pode escolher dar uma quantia extra ao prestador (também precisa ser autorizada pelo sistema de pagamento externo)
+ - Ao final, fica salvo para o usuário as informações do serviço que foi prestado;
  - O usuário poderá avaliar no sistema a experiência com o prestador
  - Em caso de problemas/complicações, o cliente pode denunciar, ao administrador, o serviço/usuário prestador (envia descrição do problema + provas do ocorrido)
  
@@ -36,6 +37,7 @@
  - Caso aceite, o usuário prestador deve negociar com o cliente a quantia que será paga pelo serviço
  - O prestador pode cancelar o serviço caso não o tenha iniciado
  - O sistema de pagamento autoriza a transação 
+ - Ao final, o sistema salva as informações do serviço prestado
  - Prestador também pode avaliar os clientes
 
 ### Descrição das ações adicionais do Administrador do sistema
