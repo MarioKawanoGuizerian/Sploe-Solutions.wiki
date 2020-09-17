@@ -16,11 +16,12 @@
  - Cliente abre um serviço com o usuário prestador
  - Cliente explica os detalhes do serviço que deseja encomendar (pode mandar texto e imagens)
  - Usuário prestador devolve uma mensagem aceitando, ou não, o serviço
+ - O Cliente pode alterar o pedido de serviço, sob confirmação de alteração pelo prestador.
  - Em caso de negócio, o cliente negocia com o prestador a quantia a ser paga, por meio de um serviço de pagamento online (PayPal ou outro serviço de carteira virtual) 
  - O sistema de pagamento autoriza a transação 
- - Caso o serviço não tenha sido iniciado, o cliente pode alterar ou cancelar o pedido, recebendo um reembolso da quantia paga (em caso de cancelamento).
+ - Caso o serviço não tenha sido iniciado, o cliente pode cancelar o pedido, recebendo um reembolso da quantia paga (em caso de cancelamento).
  - Após o serviço o cliente pode escolher dar uma quantia extra ao prestador (também precisa ser autorizada pelo sistema de pagamento externo)
- - Ao final, fica salvo para o usuário as informações do serviço que foi prestado;
+ - Ao final, fica salvo para o usuário as informações do serviço que foi prestado (histórico);
  - O usuário poderá avaliar no sistema a experiência com o prestador
  - Em caso de problemas/complicações, o cliente pode denunciar, ao administrador, o serviço/usuário prestador (envia descrição do problema + provas do ocorrido)
  
