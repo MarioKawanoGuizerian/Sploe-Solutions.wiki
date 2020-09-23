@@ -1,4 +1,6 @@
-![](https://www.imagemhost.com.br/images/2020/09/17/casodeuso.png)
+![](https://www.imagemhost.com.br/images/2020/09/17/casodeuso.png)<br/>
+### Segunda Versão <br/>
+![](https://www.imagemhost.com.br/images/2020/09/23/Caso-de-uso-V2.png)
 ## Dicionário de Dados
 ### Atores
 - **Cliente**:  Usuário que utiliza o sistema para solicitar serviços (pode fornecer feedback dos serviços)
@@ -7,6 +9,7 @@
 
 ### Casos de Uso
 -**Solicitar Serviço**: Cliente solicita a realização de um serviço, fornecendo detalhes de suas necessidades <br/>
+-**Ver Histórico**: Cliente pode visualizar todas as solicitações que já criou <br/>
 -**Gerenciar solicitação**: Cliente pode atualizar/cancelar a solicitação de serviço<br/>
 -**Escrever Análise**: Cliente pode avaliar usuários prestadores e seus serviços<br/>
 -**Fazer Denúncia**: Cliente tem a possibilidade de denunciar usuários e serviços<br/>
