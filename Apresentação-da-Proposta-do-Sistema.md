@@ -1,1 +1,2 @@
-[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://www.youtube.com/embed/noXR609SANo)
+Apresentação da proposta do sistema. Clique na imagem para acessar o vídeo<br/>
+[![Watch the video](https://img.youtube.com/vi/noXR609SANo/0.jpg)](https://www.youtube.com/embed/noXR609SANo)
