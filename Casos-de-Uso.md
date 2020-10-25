@@ -1,6 +1,7 @@
-![](https://www.imagemhost.com.br/images/2020/09/17/casodeuso.png)<br/>
-### Segunda Versão <br/>
-![](https://www.imagemhost.com.br/images/2020/09/23/Caso-de-uso-V2.png)
+![](https://www.imagemhost.com.br/images/2020/09/23/Caso-de-uso-V2.png)<br/>
+**Diagrama pós feedback (removendo decomposição funcional em administrador)**
+<br/>
+![](https://www.imagemhost.com.br/images/2020/10/25/v3.png)<br/>
 ## Dicionário de Dados
 ### Atores
 - **Cliente**:  Usuário que utiliza o sistema para solicitar serviços (pode fornecer feedback dos serviços)
