@@ -67,31 +67,32 @@ Especificação da solicitação de um serviço, pelo cliente. Este caso possui 
 <tbody>
 <tr>
 <td width="283">
-<p>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cliente busca por um servi&ccedil;o de seu interesse.</p>
+<p>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cliente busca por um servi&ccedil;o de seu interesse</p>
 </td>
 <td width="283">
-<p>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sistema exibe todos os servi&ccedil;os que se encaixam na busca.</p>
-</td>
-</tr>
-<tr>
-<td width="283">
-<p>3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Usu&aacute;rio seleciona a p&aacute;gina do servi&ccedil;o desejado.</p>
-</td>
-<td width="283">
-<p>4.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sistema exibe a p&aacute;gina contendo as informa&ccedil;&otilde;es do servi&ccedil;o.</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Todos os servi&ccedil;os que se encaixam, na busca do cliente, s&atilde;o exibidos para o mesmo</p>
 </td>
 </tr>
 <tr>
 <td width="283">
-<p>5.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Usu&aacute;rio abre uma solicita&ccedil;&atilde;o de servi&ccedil;o, informando o que precisa ser feito pelo prestador, bem como a urg&ecirc;ncia do servi&ccedil;o.</p>
+<p>3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cliente seleciona o servi&ccedil;o de seu interesse</p>
 </td>
 <td width="283">
-<p>6.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sistema envia uma mensagem para o Prestador, contendo a solicita&ccedil;&atilde;o do Cliente.</p>
-<p>7.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Sistema armazena a solicita&ccedil;&atilde;o no hist&oacute;rico do usu&aacute;rio.</p>
+<p>4.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cliente recebe as informa&ccedil;&otilde;es do servi&ccedil;o selecionado</p>
+</td>
+</tr>
+<tr>
+<td width="283">
+<p>5.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cliente abre uma solicita&ccedil;&atilde;o de servi&ccedil;o, informando o que precisa ser feito pelo prestador, bem como a urg&ecirc;ncia do servi&ccedil;o</p>
+</td>
+<td width="283">
+<p>6.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A solicita&ccedil;&atilde;o &eacute; enviada ao Prestador</p>
+<p>7.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Solicita&ccedil;&atilde;o &eacute; armazenada para consultas futuras</p>
 </td>
 </tr>
 </tbody>
 </table>
+<p>&nbsp;</p>
 
 ### Fluxo Alternativo
 <table>
