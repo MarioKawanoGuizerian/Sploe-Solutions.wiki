@@ -1,6 +1,6 @@
-Primeira Tentativa<br/>
+Primeira Tentativa (foram colocados os métodos que pareciam fazer sentido, antes do estudo do diagrama de sequência)<br/>
 ![](https://www.imagemhost.com.br/images/2020/10/18/classfinal.png)<br/>
-Nova tentativa, após olhar o diagrama de sequência
+Nova tentativa, após olhar o diagrama de sequência (Os métodos serão adicionados somente no diagrama de classes de projeto)
 ![](https://drive.google.com/uc?export=view&id=1lqQF5D1XtM2RSkMu1YYW3fNpCZ1bv7Uk)
 
 <table>
