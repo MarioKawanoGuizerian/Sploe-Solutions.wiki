@@ -1,1 +1,2 @@
+A Entrega pedia para cada integrante desenvolver o diagrama de classe de projeto baseando-se no diagrama de sequência que foi desenvolvido previamente. Visto que sou o único integrante, desenvolvi o diagrama de projeto baseado nos possíveis métodos que seriam aplicados a cada classe (pensando na possível sequência das ações).
 ![](https://drive.google.com/uc?export=view&id=1UcjOzg6si1Ej4og7kLM2CMoDKHYRsV0m)
