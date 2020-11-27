@@ -70,7 +70,7 @@ Especificação da solicitação de um serviço, pelo cliente. Este caso possui 
 <p>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cliente busca por um servi&ccedil;o de seu interesse</p>
 </td>
 <td width="283">
-<p>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Todos os servi&ccedil;os que se encaixam, na busca do cliente, s&atilde;o exibidos para o mesmo</p>
+<p>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Todos os servi&ccedil;os que ser encaixam, na busca do cliente, s&atilde;o exibidos para o mesmo</p>
 </td>
 </tr>
 <tr>
@@ -88,11 +88,11 @@ Especificação da solicitação de um serviço, pelo cliente. Este caso possui 
 <td width="283">
 <p>6.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A solicita&ccedil;&atilde;o &eacute; enviada ao Prestador</p>
 <p>7.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Solicita&ccedil;&atilde;o &eacute; armazenada para consultas futuras</p>
+<p>8.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O cliente recebe uma mensagem de sucesso na abertura da solicita&ccedil;&atilde;o</p>
 </td>
 </tr>
 </tbody>
 </table>
-<p>&nbsp;</p>
 
 ### Fluxo Alternativo
 <table>
@@ -102,7 +102,15 @@ Especificação da solicitação de um serviço, pelo cliente. Este caso possui 
 <p>&nbsp;</p>
 </td>
 <td width="283">
-<p><strong>&nbsp;&nbsp;</strong>2. Sistema informa ao cliente que n&atilde;o existem resultados para a busca apresentada</p>
+<p>2.&nbsp; Sistema informa ao cliente que n&atilde;o existem resultados para a busca apresentada</p>
+</td>
+</tr>
+<tr>
+<td width="283">
+<p>&nbsp;</p>
+</td>
+<td width="283">
+<p>8.&nbsp;&nbsp; Em caso de erro, o cliente receber&aacute; uma mensagem de falha na abertura da solicita&ccedil;&atilde;o</p>
 </td>
 </tr>
 </tbody>
