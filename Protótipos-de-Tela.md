@@ -1,3 +1,4 @@
+**OBS:** O Google Drive foi utilizado para salvar as imagens. Caso estas não apareçam, ao entrar, basta recarregar a página.
 ### Buscar Serviço
 ![](https://drive.google.com/uc?export=view&id=155M13OJsFZ0gSJLNaRAhjIMfCxZTjibs)
 ### Tela do Serviço
