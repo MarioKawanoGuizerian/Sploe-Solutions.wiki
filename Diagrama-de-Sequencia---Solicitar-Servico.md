@@ -1,4 +1,6 @@
-Diagrama de sequência  inicial do caso de uso 'Solicitar Serviço', feito por Mario Kawano Guizerian<br/>
+OBS: O Google Drive foi utilizado para salvar a imagem. Caso esta não apareça, ao entrar, basta recarregar a página. 
+<br/>
+### Diagrama de sequência  inicial do caso de uso 'Solicitar Serviço', feito por Mario Kawano Guizerian<br/>
 ![](https://drive.google.com/uc?export=view&id=1kEFKYqI_m1wI85sdlTAOg2-N9x9c3oNk)
 <br/>
 **Passos a serem seguidos**
