@@ -1,2 +1,8 @@
-A Entrega pedia para cada integrante desenvolver o diagrama de classe de projeto baseando-se no diagrama de sequência que foi desenvolvido previamente. Visto que sou o único integrante, desenvolvi o diagrama de projeto baseado nos possíveis métodos que iriam aparecer nos diagramas de sequência.
-![](https://drive.google.com/uc?export=view&id=1UcjOzg6si1Ej4og7kLM2CMoDKHYRsV0m)
+**OBS:** O Google Drive foi utilizado para salvar as imagens. Caso as mesmas não apareçam, ao entrar, basta recarregar a página.
+
+**Diagrama de sequência completo para o caso de Solicitar Serviço**
+![](https://drive.google.com/uc?export=view&id=1K-Tw4VtJOrtw2gK0z4OD29Tb6yKuUKRL)
+
+<br/>
+
+**Diagrama de Classe de Projeto para o caso de Solicitar Serviço**
