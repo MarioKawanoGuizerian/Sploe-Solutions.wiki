@@ -1,7 +1,7 @@
 Primeira Tentativa (foram colocados os métodos que pareciam fazer sentido, antes do estudo do diagrama de sequência)<br/>
 ![](https://www.imagemhost.com.br/images/2020/10/18/classfinal.png)<br/>
 Nova tentativa, após olhar o diagrama de sequência (Os métodos serão adicionados somente no diagrama de classes de projeto)
-![](https://drive.google.com/uc?export=view&id=1lqQF5D1XtM2RSkMu1YYW3fNpCZ1bv7Uk)
+![](https://drive.google.com/uc?export=view&id=1JG9DPCEu_P4rNnp9I7BBe36uupBSFtMc)
 
 <table>
 <tbody>
